@@ -1,0 +1,7 @@
+sources:
+  - name: raw_bank
+    database: bank_dw
+    schema: raw
+    tables:
+      - name: BANK_TRANSACTIONS
+        description: "Raw daily bank transactions landed from core banking"
